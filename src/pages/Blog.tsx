@@ -8,6 +8,8 @@ import { SEOHead } from "@/components/SEOHead";
 import { Picture } from "@/components/Picture";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { SAVINGS_PATH } from "@/content/travelSavings2027";
+import { FIRST_CRUISE_PATH, firstCruiseCopy } from "@/content/firstCruiseSanJuan";
+import { showArticleDrafts } from "@/lib/draftRoutes";
 import savingsImg from "@/assets/blog-savings-flight-sunset.jpg";
 import blogMicrocationsImg from "@/assets/blog-microcations.jpg";
 import blogLuxuryImg from "@/assets/blog-luxury-travel.jpg";
@@ -71,6 +73,26 @@ const Blog = () => {
           </h1>
         </div>
       </div>
+
+      {showArticleDrafts && (
+        <section className="py-8 bg-background" aria-label={language === "es" ? "Borradores para revisar" : "Drafts to review"}>
+          <div className="container mx-auto px-6 max-w-5xl">
+            <div className="gold-border rounded-sm p-6">
+              <p className="font-body text-gold text-xs tracking-[0.15em] uppercase mb-3">
+                {language === "es" ? "Borrador · No publicado" : "Draft · Not published"}
+              </p>
+              <h2 className="font-heading text-2xl text-foreground mb-3">{firstCruiseCopy[language].title}</h2>
+              <p className="text-muted-foreground text-sm mb-4">
+                {language === "es" ? "Para revisar antes del 15 de diciembre de 2026. Visible solo en el preview." : "For review before December 15, 2026. Visible only in the preview."}
+              </p>
+              <Link to={localPath(FIRST_CRUISE_PATH)} className="inline-flex items-center gap-2 text-gold underline font-body text-sm">
+                {language === "es" ? "Ver borrador" : "View draft"}
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="py-8 bg-background">
         <div className="container mx-auto px-6">
