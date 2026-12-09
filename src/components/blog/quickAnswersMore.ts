@@ -72,17 +72,6 @@ export const MORE_QUICK_ANSWERS: Record<string, Block> = {
       "By choosing safe, well-located options, coordinating transfers and being available if something changes.",
       "Escogiendo opciones seguras y bien ubicadas, coordinando traslados y estando disponible si algo cambia."),
   ]},
-  trends: { heading: H, related: [L.save, L.rivers, L.trips, L.contact], items: [
-    q("What travel trends matter for travelers from Puerto Rico?", "¿Qué tendencias importan a quien viaja desde Puerto Rico?",
-      "Shorter getaways, river cruises, wellness trips and planning further ahead to secure better flights.",
-      "Escapadas más cortas, cruceros de río, viajes de bienestar y planificar con más tiempo para conseguir mejores vuelos."),
-    q("How far ahead should I plan?", "¿Con cuánto tiempo debo planificar?",
-      "For cruises and peak seasons, several months ahead usually gives you more choice of cabins, flights and hotels.",
-      "Para cruceros y temporadas altas, varios meses antes normalmente te da más opciones de camarotes, vuelos y hoteles."),
-    q("Is travel insurance worth it?", "¿Vale la pena el seguro de viaje?",
-      "It's worth considering for international trips and cruises, where a cancellation or medical issue can be costly.",
-      "Vale la pena considerarlo en viajes internacionales y cruceros, donde una cancelación o problema médico puede salir caro."),
-  ]},
   worthAgent: { heading: H, related: [L.save, L.trips, L.sj, L.contact], items: [
     q("Is it worth using a travel agent?", "¿Vale la pena usar un agente de viaje?",
       "Especially for cruises, honeymoons, group trips and multi-country itineraries, where details make a big difference.",
