@@ -434,7 +434,7 @@ export const es: typeof en = {
     featured: "Destacado",
     featuredPost: {
       category: "Consejos de Viaje",
-      title: "¿Reservaste en Expedia? Igual usaste una agencia de viajes",
+      title: "¿Reservaste en Expedia? Entonces usaste una agencia de viajes",
       excerpt:
         "Expedia y Booking.com son agencias de viajes en línea. Qué significa eso cuando una reserva sale mal y cómo protegerte si reservas por tu cuenta.",
       date: "16 de diciembre de 2026",
