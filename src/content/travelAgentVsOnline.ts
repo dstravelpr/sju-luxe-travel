@@ -75,7 +75,7 @@ export const agentVsOnlineCopy: Record<"en" | "es", {
     ctaLabel: "Talk to your travel agent",
   },
   es: {
-    title: "¿Reservaste en Expedia? Igual usaste una agencia de viajes",
+    title: "¿Reservaste en Expedia? Entonces usaste una agencia de viajes",
     seoTitle: "Agente de viaje o reservar en línea: igual usaste una agencia",
     description: "Reservar en Expedia o Booking.com es usar una agencia de viajes en línea. Qué significa cuando algo sale mal y cómo te ayuda un agente de viaje.",
     eyebrow: "Consejos de viaje",
