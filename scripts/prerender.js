@@ -9,6 +9,7 @@ import { replaceMeta, escapeHtml } from "./seo-html.js";
 const snapshots = {
   ...JSON.parse(fs.readFileSync(path.resolve("scripts/route-seo-snapshots.json"), "utf-8")),
   ...JSON.parse(fs.readFileSync(path.resolve("scripts/travel-savings-seo-snapshots.json"), "utf-8")),
+  ...JSON.parse(fs.readFileSync(path.resolve("scripts/article-seo-snapshots.json"), "utf-8")),
 };
 
 const DIST = path.resolve("dist");
@@ -42,6 +43,10 @@ const ROUTE_IMAGES = {
 // Route content (Spanish is the default variant unless noted)
 // ---------------------------------------------------------------
 const pages = {
+  "/blog/travel-agent-vs-booking-online": {
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+  },
   "/blog/avoid-high-travel-costs-2027": {
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",

@@ -9,6 +9,8 @@ import { Picture } from "@/components/Picture";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { SAVINGS_PATH } from "@/content/travelSavings2027";
 import { FIRST_CRUISE_PATH, firstCruiseCopy } from "@/content/firstCruiseSanJuan";
+import { AGENT_VS_ONLINE_PATH, agentVsOnlineCopy } from "@/content/travelAgentVsOnline";
+import hotelDeskImg from "@/assets/blog-hotel-front-desk.jpg";
 import { showArticleDrafts } from "@/lib/draftRoutes";
 import savingsImg from "@/assets/blog-savings-flight-sunset.jpg";
 import blogMicrocationsImg from "@/assets/blog-microcations.jpg";
@@ -31,7 +33,7 @@ const Blog = () => {
     if (!node) return;
     for (const card of Array.from(node.children)) {
       const href = card.getAttribute("href") ?? "";
-      const groups = [[], ["duero", "reposicionamiento", "micro-vacaciones"], ["concierge", "save-money", "what-luxury", "avoid-high-travel-costs"], ["river-cruising", "duero", "wellness"], ["duero", "what-luxury"]];
+      const groups = [[], ["duero", "reposicionamiento", "micro-vacaciones"], ["concierge", "save-money", "what-luxury", "avoid-high-travel-costs", "travel-agent-vs-booking-online"], ["river-cruising", "duero", "wellness"], ["duero", "what-luxury"]];
       (card as HTMLElement).hidden = activeCategoryIndex !== 0 && !groups[activeCategoryIndex]?.some(slug => href.includes(slug));
     }
   };
@@ -184,6 +186,42 @@ const Blog = () => {
             </h2>
           </div>
           <div ref={filterCards} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Link
+              to={localPath(AGENT_VS_ONLINE_PATH)}
+              className="gold-border gold-border-hover rounded-sm overflow-hidden group block"
+            >
+              <article>
+                <div className="aspect-[16/9] bg-charcoal relative overflow-hidden">
+                  <div className="absolute top-3 left-3 px-2.5 py-1 bg-gold-gradient text-primary-foreground text-[10px] tracking-[0.15em] uppercase font-semibold rounded-sm z-10">
+                    {agentVsOnlineCopy[language].eyebrow}
+                  </div>
+                  <img
+                    src={hotelDeskImg}
+                    alt={agentVsOnlineCopy[language].alt}
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-6">
+                  <h3 className="font-heading text-lg text-foreground mb-3 group-hover:text-gold transition-colors">
+                    {agentVsOnlineCopy[language].title}
+                  </h3>
+                  <p className="text-muted-foreground text-xs leading-relaxed mb-4">
+                    {agentVsOnlineCopy[language].cardExcerpt}
+                  </p>
+
+                  <div className="flex items-center justify-between text-muted-foreground text-[11px]">
+                    <span className="flex items-center gap-1.5">
+                      <User size={11} className="text-gold" />
+                      Daniel Santiago Díaz
+                    </span>
+                    <span className="flex items-center gap-1.5">
+                      <Clock size={11} className="text-gold" />5 min
+                    </span>
+                  </div>
+                </div>
+              </article>
+            </Link>
             <Link
               to={localPath("/blog/crucero-fluvial-duero-desde-puerto-rico")}
               className="gold-border gold-border-hover rounded-sm overflow-hidden group block"

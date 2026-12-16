@@ -81,6 +81,7 @@ const CrucerosReposicionamientoBlog = lazy(
 const FirstCruiseSanJuan = lazy(() => import("./pages/blog/FirstCruiseSanJuan.tsx"));
 import { previewOnlyRoutes, showArticleDrafts } from "@/lib/draftRoutes";
 import { FIRST_CRUISE_PATH } from "@/content/firstCruiseSanJuan";
+const TravelAgentVsBookingOnline = lazy(() => import("./pages/blog/TravelAgentVsBookingOnline.tsx"));
 const TravelSavings2027 = lazy(() => import("./pages/blog/TravelSavings2027.tsx"));
 const Privacy = lazy(() => import("./pages/Privacy.tsx"));
 const Terms = lazy(() => import("./pages/Terms.tsx"));
@@ -115,6 +116,7 @@ const appRoutes = [
     { path: FIRST_CRUISE_PATH, element: <FirstCruiseSanJuan /> },
   ]),
   { path: "/blog/avoid-high-travel-costs-2027", element: <TravelSavings2027 /> },
+  { path: "/blog/travel-agent-vs-booking-online", element: <TravelAgentVsBookingOnline /> },
   { path: "/", element: <Index /> },
   { path: "/about", element: <About /> },
   { path: "/destinations", element: <Destinations /> },
