@@ -125,12 +125,8 @@ const Blog = () => {
                 {t.blog.featured}
               </div>
               <img
-                src={savingsImg}
-                alt={
-                  language === "es"
-                    ? "Avión despegando al atardecer"
-                    : "Airplane taking off at sunset"
-                }
+                src={hotelDeskImg}
+                alt={agentVsOnlineCopy[language].alt}
                 className="w-full h-full object-cover"
                 width={1600}
                 height={900}
@@ -161,7 +157,7 @@ const Blog = () => {
                 </span>
               </div>
               <Link
-                to={localPath(SAVINGS_PATH)}
+                to={localPath(AGENT_VS_ONLINE_PATH)}
                 className="inline-flex items-center gap-2 text-gold hover:text-gold-light transition-colors font-body text-sm tracking-wide"
               >
                 {t.blog.readArticle}
@@ -187,27 +183,27 @@ const Blog = () => {
           </div>
           <div ref={filterCards} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Link
-              to={localPath(AGENT_VS_ONLINE_PATH)}
+              to={localPath(SAVINGS_PATH)}
               className="gold-border gold-border-hover rounded-sm overflow-hidden group block"
             >
               <article>
                 <div className="aspect-[16/9] bg-charcoal relative overflow-hidden">
                   <div className="absolute top-3 left-3 px-2.5 py-1 bg-gold-gradient text-primary-foreground text-[10px] tracking-[0.15em] uppercase font-semibold rounded-sm z-10">
-                    {agentVsOnlineCopy[language].eyebrow}
+                    {language === "es" ? "Consejos de Viaje" : "Travel Tips"}
                   </div>
                   <img
-                    src={hotelDeskImg}
-                    alt={agentVsOnlineCopy[language].alt}
+                    src={savingsImg}
+                    alt={language === "es" ? "Avión despegando al atardecer" : "Airplane taking off at sunset"}
                     className="w-full h-full object-cover"
                     loading="lazy"
                   />
                 </div>
                 <div className="p-6">
                   <h3 className="font-heading text-lg text-foreground mb-3 group-hover:text-gold transition-colors">
-                    {agentVsOnlineCopy[language].title}
+                    {language === "es" ? "Cómo evitar gastos altos en tus viajes de 2027 (sin quedarte en casa)" : "How to Avoid High Costs on Your 2027 Trips (Without Staying Home)"}
                   </h3>
                   <p className="text-muted-foreground text-xs leading-relaxed mb-4">
-                    {agentVsOnlineCopy[language].cardExcerpt}
+                    {language === "es" ? "Compara el costo completo del viaje, monitorea vuelos, revisa qué incluye tu crucero y confirma los cargos por planificación antes de reservar." : "Compare the total cost of the trip, track flights, check what your cruise includes and confirm travel planning fees before you book."}
                   </p>
 
                   <div className="flex items-center justify-between text-muted-foreground text-[11px]">
@@ -216,7 +212,7 @@ const Blog = () => {
                       Daniel Santiago Díaz
                     </span>
                     <span className="flex items-center gap-1.5">
-                      <Clock size={11} className="text-gold" />5 min
+                      <Clock size={11} className="text-gold" />6 min
                     </span>
                   </div>
                 </div>

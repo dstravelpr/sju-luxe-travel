@@ -434,11 +434,11 @@ export const es: typeof en = {
     featured: "Destacado",
     featuredPost: {
       category: "Consejos de Viaje",
-      title: "Cómo evitar gastos altos en tus viajes de 2027 (sin quedarte en casa)",
+      title: "¿Reservaste en Expedia? Igual usaste una agencia de viajes",
       excerpt:
-        "Planifica tus viajes de 2027 desde Puerto Rico: compara el costo completo del viaje, monitorea vuelos, revisa qué incluye realmente tu crucero y confirma los cargos por planificación antes de reservar.",
-      date: "27 de noviembre de 2026",
-      readTime: "6 min de lectura",
+        "Expedia y Booking.com son agencias de viajes en línea. Qué significa eso cuando una reserva sale mal y cómo protegerte si reservas por tu cuenta.",
+      date: "16 de diciembre de 2026",
+      readTime: "5 min de lectura",
     },
     posts: [
       {

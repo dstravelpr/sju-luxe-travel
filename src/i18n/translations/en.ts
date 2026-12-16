@@ -432,11 +432,11 @@ export const en = {
     featured: "Featured",
     featuredPost: {
       category: "Travel Tips",
-      title: "How to Avoid High Costs on Your 2027 Trips (Without Staying Home)",
+      title: "You Booked on Expedia? You Still Used a Travel Agency",
       excerpt:
-        "Plan your 2027 trips from Puerto Rico: compare the total cost of the trip, track flights, check what your cruise really includes and confirm travel planning fees before you book.",
-      date: "November 27, 2026",
-      readTime: "6 min read",
+        "Expedia and Booking.com are online travel agencies. What that means when a reservation goes wrong, and how to protect yourself if you book on your own.",
+      date: "December 16, 2026",
+      readTime: "5 min read",
     },
     posts: [
       {
